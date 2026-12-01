@@ -22,7 +22,7 @@ engine = [
     "pydantic-settings>=2.16.2",
     "python-dotenv>=1.2.3",
     # Lets the image's init script read aiEngine.enabled from settings.yml before starting us.
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
     "sqlite-vec>=0.1.9",
     "uvicorn>=0.52.4",
 ]
