@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.13.*"
 
 [[package]]
@@ -307,7 +307,7 @@ wheels = [
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.97.0"
+version = "0.112.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -320,9 +320,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/16/8920aa3397e0d7e31b63d12489b3de9ee78eb5ebe65e0e1e4a2dbad6c08a/datamodel_code_generator-0.97.0.tar.gz", hash = "sha256:21b00b0ed814ba522d096c8320ff6719dceb4bf5e23466d51fdb79aa6df6ffd6", size = 10289626, upload-time = "2026-11-17T01:23:04.504Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/67/07/c184a3ec3cd20ab29fe7b7231e3a5052a312478697c2ac60529eb55f903a/datamodel_code_generator-0.112.0.tar.gz", hash = "sha256:f4811328f5d4de970bbbe40729252c6094648e76692faa86ed21ebc162c0ce42", size = 15705318, upload-time = "2026-12-14T17:45:13.469Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/02/3b585acd400f5a0c8b940262e0a62adb1ce351333e11a7d547d59aae7652/datamodel_code_generator-0.97.0-py3-none-any.whl", hash = "sha256:b1d929491dbf38b0acc9b2e8fa4675c003d56a5a93a6959e46df742224723734", size = 2513658, upload-time = "2026-11-17T01:23:02.596Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/45/320078f0d8294445c7026c6f3ae50d071690a3e959d908dfaa449f3cd380/datamodel_code_generator-0.112.0-py3-none-any.whl", hash = "sha256:a2871d3c2bfa90a37a1bfe75c8dc1376524ad4540e3f0b66979fbe6ae3bb44fc", size = 2809406, upload-time = "2026-12-14T17:45:11.227Z" },
 ]
 
 [package.optional-dependencies]
@@ -361,6 +361,7 @@ wheels = [
 name = "engine"
 version = "0.1.0"
 source = { editable = "." }
+default-groups = []
 
 [package.dev-dependencies]
 cucumber = [
@@ -445,7 +446,7 @@ engine = [
 ]
 engine-dev = [
     { name = "anyio", specifier = ">=4.16.0" },
-    { name = "datamodel-code-generator", extras = ["ruff"], specifier = "==0.97.0" },
+    { name = "datamodel-code-generator", extras = ["ruff"], specifier = "==0.112.0" },
     { name = "pyrefly", specifier = "==1.4.1" },
     { name = "pytest", specifier = ">=9.1.1" },
     { name = "referencing", specifier = ">=0.37.0" },
