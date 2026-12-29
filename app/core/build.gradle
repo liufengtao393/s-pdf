@@ -63,7 +63,7 @@ dependencies {
     // veraPDF still uses javax.xml.bind, not the new jakarta namespace
     implementation 'javax.xml.bind:jaxb-api:2.3.1'
     implementation 'com.sun.xml.bind:jaxb-impl:2.3.9'
-    implementation 'com.sun.xml.bind:jaxb-core:4.0.9'
+    implementation 'com.sun.xml.bind:jaxb-core:4.0.10'
 
     implementation 'org.apache.pdfbox:jbig2-imageio:3.0.5'
     // ImageIO plugins PDFBox finds at runtime: without jpeg2000 a JPXDecode image in a PDF cannot
