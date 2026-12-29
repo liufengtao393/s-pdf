@@ -9,7 +9,7 @@ dependencies = []
 # Runtime dependencies for the AI document engine service.
 engine = [
     "cryptography>=50.0.2",
-    "fastapi>=0.162.2",
+    "fastapi>=0.168.4",
     # Imported directly by stirling.services.runtime; the model SDKs share this client library.
     "httpx2>=2.12.0",
     "opentelemetry-sdk>=1.45.2",
